@@ -111,14 +111,13 @@
     #customCursor.interactive .c-cross { display: none; }
     #customCursor.interactive .c-rod { display: inline-block; }
 
-    /* menu laterale minimale: testo verticale sul bordo sinistro, peso 300 (il più sottile del font) */
+    /* menu minimale: testo orizzontale in maiuscolo, in basso a sinistra, peso 300 (il più sottile del font) */
     .side-menu {
       position: fixed;
-      top: 50%; left: 1.1rem;
-      transform: translateY(-50%);
+      bottom: 1.4rem; left: 1.6rem;
       z-index: 26;
       display: flex;
-      flex-direction: column;
+      flex-direction: row;
       gap: 1.6rem;
     }
     .menu-link {
@@ -126,12 +125,10 @@
       font-weight: 300;
       font-size: 0.72rem;
       letter-spacing: 0.38em;
-      text-transform: lowercase;
+      text-transform: uppercase;
       color: #ffd93d;
       text-decoration: none;
-      writing-mode: vertical-rl;
-      transform: rotate(180deg);
-      padding: 14px 8px;
+      padding: 10px 8px;
       user-select: none;
       -webkit-tap-highlight-color: transparent;
       text-shadow: 0 0 6px rgba(255,217,61,0.45);
